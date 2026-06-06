@@ -1,0 +1,14 @@
+{
+  "name": "hot-video-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn hot news topics into script, audio transcript, and Remotion scene data.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "tts": "node src/02-tts-mimo.js",
+    "transcribe": "node src/03-transcribe-whisper.js"
+  }
+}

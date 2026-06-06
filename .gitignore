@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+npm-debug.log*
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+data/audio/*
+!data/audio/.gitkeep
+
+.DS_Store
+Thumbs.db
